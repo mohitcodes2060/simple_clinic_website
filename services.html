@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>WellSpring – Services</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="General practice, immunizations, family medicine and more.">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+<header class="nav">
+  <div class="container wrap">
+    <a class="brand" href="index.html"><span class="logo">W</span><strong>WellSpring Family Clinic</strong></a>
+    <button class="burger" aria-label="Toggle navigation">☰</button>
+    <nav class="menu">
+      <a href="index.html">Home</a><a class="active" href="services.html">Services</a>
+      <a href="bmi.html">BMI Calculator</a><a href="appointment.html">Appointment</a>
+      <a href="about.html">About</a><a href="contact.html">Contact</a>
+      <a href="shop.html">Shop</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <h1>Our Services</h1>
+    <p class="mt-2" style="color:var(--muted)">We provide evidence-based primary care for the whole family, with kind, clear guidance at every step. We treat like our own family.</p>
+
+    <div class="grid cols-3 mt-3">
+      <article class="card reveal">
+        <h3>General Practice</h3>
+        <p>Same day consults, repeat scripts, pathology referrals, and long-term care plans tailored to you. We listen first, then agree on a plan that suits your life.</p>
+      </article>
+
+      <article class="card reveal delay-1">
+        <h3>Immunizations</h3>
+        <p>Routine childhood vaccines, adult boosters, and travel shots explained clearly and given with gentle care. We’ll answer questions so you feel confident.</p>
+      </article>
+
+      <article class="card reveal delay-2">
+        <h3>Women’s Health</h3>
+        <p>Screenings, contraception, fertility and antenatal support in a respectful, unhurried setting. We coordinate referrals and keep your care connected.</p>
+      </article>
+
+      <article class="card reveal">
+        <h3>Men’s Health</h3>
+        <p>Heart-health checks, prostate screening discussions, sleep and mental well-being practical help without judgement, focused on what matters to you.</p>
+      </article>
+
+      <article class="card reveal delay-1">
+        <h3>Children’s Health</h3>
+        <p>Warm, kid-friendly visits for growth checks, allergies, asthma action plans, and common illnesses. We make room for questions yours and theirs.</p>
+      </article>
+
+      <article class="card reveal delay-2">
+        <h3>Travel & Lifestyle</h3>
+        <p>Pre-travel advice, vaccine planning, nutrition coaching, quitting-smoking support, and healthier sleep habits to keep you well at home and away.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer><div class="container">© <span id="y"></span> WellSpring Family Clinic</div></footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

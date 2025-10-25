@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>WellSpring – Appointment Request</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Request an appointment at WellSpring Family Clinic." />
+  <link rel="stylesheet" href="assets/style.css" />
+
+
+  <script defer src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+<header class="nav">
+  <div class="container wrap">
+    <a class="brand" href="index.html"><span class="logo">W</span><strong>WellSpring Family Clinic</strong></a>
+    <button class="burger" aria-label="Toggle navigation">☰</button>
+    <nav class="menu">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="bmi.html">BMI Calculator</a>
+      <a class="active" href="appointment.html">Appointment</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="shop.html">Shop</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <h1>Request an Appointment</h1>
+    <p class="subtitle">Fill in your details and we’ll confirm by email/phone.</p>
+
+    <div class="card reveal">
+      <form id="appt-form">
+        <div class="inline">
+          <div class="input">
+            <label for="aname">Name</label>
+            <input id="aname" name="name" autocomplete="name" required />
+          </div>
+          <div class="input">
+            <label for="aemail">Email</label>
+            <input id="aemail" name="email" type="email" autocomplete="email" required />
+          </div>
+        </div>
+
+        <div class="inline">
+          <div class="input">
+            <label for="aphone">Phone</label>
+            <input id="aphone" name="phone" inputmode="tel" autocomplete="tel" placeholder="e.g., 04 1234 5678" required />
+          </div>
+          <div class="input">
+            <label for="adate">Preferred Date</label>
+            <input id="adate" name="date" type="date" />
+          </div>
+        </div>
+
+        <div class="input">
+          <label for="amsg">Message (reason/notes)</label>
+          <textarea id="amsg" name="message" rows="5" placeholder="Brief reason for visit, preferred time…"></textarea>
+        </div>
+
+        <button class="btn" type="submit">Send Request</button>
+      </form>
+
+
+      <div id="appt-msg" class="notice mt-3" role="status" aria-live="polite"></div>
+      <p class="help mt-2">If this is urgent, please call reception.</p>
+    </div>
+  </div>
+</section>
+
+<footer><div class="container">© <span id="y"></span> WellSpring Family Clinic</div></footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

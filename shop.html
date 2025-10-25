@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>WellSpring – Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Clinic-approved home health supplies for families." />
+  <link rel="stylesheet" href="assets/style.css" />
+
+
+  <script defer src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body id="shop-page">
+<header class="nav">
+  <div class="container wrap">
+    <a class="brand" href="index.html"><span class="logo">W</span><strong>WellSpring Family Clinic</strong></a>
+    <button class="burger" aria-label="Toggle navigation">☰</button>
+    <nav class="menu">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="bmi.html">BMI Calculator</a>
+      <a href="appointment.html">Appointment</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="active" href="shop.html">Shop</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <h1>Clinic-approved supplies for home care</h1>
+    <p class="subtitle">Simple wellness and first-aid items our clinicians are happy to recommend. For prescription medicines or emergency care, please book an appointment or call us.</p>
+
+    <div class="shop-grid mt-3">
+      <!-- Products -->
+      <div class="grid cols-3 products-col">
+        <!-- Product 1 -->
+        <article class="card product reveal" 
+                 data-id="p1" data-name="Digital Thermometer" data-price="24.00">
+          <img class="product-img" src="images/thermometer.jpg" alt="Digital thermometer for home use" />
+          <div class="product-body">
+            <h3>Digital Thermometer</h3>
+            <p class="muted">Fast, accurate readings for all ages.</p>
+            <ul class="mini">
+              <li>Soft tip, beeps on completion</li>
+              <li>Includes fever guide card</li>
+            </ul>
+            <div class="product-foot">
+              <span class="price">$24.00</span>
+              <button class="btn add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="card product reveal delay-1" 
+                 data-id="p2" data-name="Blood Pressure Monitor" data-price="69.00">
+          <img class="product-img" src="images/bp.jpg" alt="Upper-arm digital blood pressure monitor" />
+          <div class="product-body">
+            <h3>Blood Pressure Monitor</h3>
+            <p class="muted">Upper-arm cuff with memory & WHO indicator.</p>
+            <ul class="mini">
+              <li>Clinician-approved model</li>
+              <li>Wide cuff (22–42 cm)</li>
+            </ul>
+            <div class="product-foot">
+              <span class="price">$69.00</span>
+              <button class="btn add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="card product reveal delay-2" 
+                 data-id="p3" data-name="Pulse Oximeter" data-price="39.00">
+          <img class="product-img" src="images/pulse.jpg" alt="Pulse oximeter for measuring oxygen saturation" />
+          <div class="product-body">
+            <h3>Pulse Oximeter</h3>
+            <p class="muted">Quick SpO₂ & pulse rate check at home.</p>
+            <ul class="mini">
+              <li>Auto shut-off, carry pouch</li>
+              <li>For adults & teens</li>
+            </ul>
+            <div class="product-foot">
+              <span class="price">$39.00</span>
+              <button class="btn add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="card product reveal" 
+                 data-id="p4" data-name="Glucometer Starter Kit" data-price="79.00">
+          <img class="product-img" src="images/glucometer.jpg" alt="Blood glucose meter starter kit" />
+          <div class="product-body">
+            <h3>Glucometer Starter Kit</h3>
+            <p class="muted">Includes meter, lancing device & 10 strips.</p>
+            <ul class="mini">
+              <li>Talk to your clinician before changes</li>
+              <li>Keep a daily log (PDF included)</li>
+            </ul>
+            <div class="product-foot">
+              <span class="price">$79.00</span>
+              <button class="btn add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 5 -->
+        <article class="card product reveal delay-1" 
+                 data-id="p5" data-name="Nebulizer (Home)" data-price="89.00">
+          <img class="product-img" src="images/nebulizer.jpg" alt="Home nebulizer device with masks" />
+          <div class="product-body">
+            <h3>Nebulizer (Home)</h3>
+            <p class="muted">Compact compressor, adult & child masks.</p>
+            <ul class="mini">
+              <li>Use only with prescribed solutions</li>
+              <li>Quiet operation</li>
+            </ul>
+            <div class="product-foot">
+              <span class="price">$89.00</span>
+              <button class="btn add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 6 -->
+        <article class="card product reveal delay-2" 
+                 data-id="p6" data-name="Family First-Aid Kit" data-price="49.00">
+          <img class="product-img" src="images/firstaid.jpg" alt="Family first-aid kit contents" />
+          <div class="product-body">
+            <h3>Family First-Aid Kit</h3>
+            <p class="muted">Home & travel essentials in one pack.</p>
+            <ul class="mini">
+              <li>Bandages, gauze, antiseptic, gloves</li>
+              <li>Clinician tips card inside</li>
+            </ul>
+            <div class="product-foot">
+              <span class="price">$49.00</span>
+              <button class="btn add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 7 -->
+        <article class="card product reveal" 
+                 data-id="p7" data-name="Hot/Cold Pack (Reusable)" data-price="14.00">
+          <img class="product-img" src="images/gelpack.jpg" alt="Reusable hot/cold gel pack" />
+          <div class="product-body">
+            <h3>Hot/Cold Pack (Reusable)</h3>
+            <p class="muted">Comfort therapy for minor aches & sprains.</p>
+            <ul class="mini">
+              <li>Microwave or chill in freezer</li>
+              <li>Soft cover included</li>
+            </ul>
+            <div class="product-foot">
+              <span class="price">$14.00</span>
+              <button class="btn add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 8 -->
+        <article class="card product reveal delay-1" 
+                 data-id="p8" data-name="Knee Support (Adjustable)" data-price="29.00">
+          <img class="product-img" src="images/knee.jpg" alt="Adjustable knee support brace" />
+          <div class="product-body">
+            <h3>Knee Support (Adjustable)</h3>
+            <p class="muted">Everyday support; see our physio for rehab.</p>
+            <ul class="mini">
+              <li>Breathable, washable</li>
+              <li>Fits left or right knee</li>
+            </ul>
+            <div class="product-foot">
+              <span class="price">$29.00</span>
+              <button class="btn add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Cart / Enquiry panel -->
+      <aside class="card cart-panel reveal">
+        <h3>Your Cart</h3>
+        <div id="cart-empty" class="muted">No items yet.</div>
+        <ul id="cart-list" class="cart-list"></ul>
+
+        <div class="cart-total-row">
+          <span>Total</span>
+          <strong id="cart-total">$0.00</strong>
+        </div>
+
+        <div class="cart-actions">
+          <button id="clear-cart" class="btn outline">Clear Cart</button>
+        </div>
+
+        <hr class="sep" />
+
+        <h3>Enquire / Click & Collect</h3>
+        <form id="cart-form">
+          <div class="input">
+            <label for="order-name">Name</label>
+            <input id="order-name" name="name" required />
+          </div>
+          <div class="input">
+            <label for="order-email">Email</label>
+            <input id="order-email" name="email" type="email" required />
+          </div>
+          <div class="input">
+            <label for="order-phone">Phone</label>
+            <input id="order-phone" name="phone" inputmode="tel" placeholder="e.g., 04 1234 5678" required />
+          </div>
+          <div class="input">
+            <label for="order-note">Note (optional)</label>
+            <textarea id="order-note" name="note" rows="3" placeholder="Preferred pickup time, questions…"></textarea>
+          </div>
+          <button id="order-submit" class="btn" type="submit">Send Enquiry</button>
+        </form>
+
+        <div id="cart-msg" class="notice mt-3" aria-live="polite"></div>
+        <p class="help mt-2">We’ll confirm stock & pickup by email/phone. For urgent needs, call reception.</p>
+      </aside>
+    </div>
+
+    <p class="disclaimer mt-3">Products are general wellness/first-aid items. They are not a substitute for professional diagnosis or treatment. Use devices as directed; consult your clinician if unsure.</p>
+  </div>
+</section>
+
+<footer><div class="container">© <span id="y"></span> WellSpring Family Clinic</div></footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
